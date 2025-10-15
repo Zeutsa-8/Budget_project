@@ -1,0 +1,12 @@
+
+=== Résumé du budget mensuel ===
+Revenu : 1000.00 $
+Total des dépenses : 1004.00 $
+Solde restant : -4.00 $
+
+Détails :
+- Loyer : 720.00 $
+- Transport : 63.00 $
+- Téléphone : 41.00 $
+- Nourriture : 100.00 $
+- Divertissement : 80.00 $
